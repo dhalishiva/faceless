@@ -6,7 +6,7 @@
 | 2 App | Voice engine, studio, preview, export, loops, fallback pages, tests, README | done |
 | 3 Backend | Not needed in v1 (D-002) | n/a |
 | 4 Security review | docs/SECURITY.md, headers, dependency audit | done |
-| 5 Hosting | Push, Vercel deploy, CI, docs/DEPLOYMENT.md, live check | in progress |
+| 5 Hosting | Push, Vercel deploy, CI, docs/DEPLOYMENT.md, live check | done |
 
 ## Next ideas
 - [ ] More voices (`src/config/voices.ts`)

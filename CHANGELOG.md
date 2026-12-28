@@ -3,6 +3,7 @@
 ## [phase-5] 2026-12-28
 - ADDED    .github/workflows/ci.yml - lint, test, type-check, build and audit on every push
 - ADDED    docs/DEPLOYMENT.md - hosting guide for the Vercel project (D-003)
+- ADDED    Production deployment at storyloop-one.vercel.app; voice, preview and MP4 export checked there
 
 ## [phase-4] 2026-12-28
 - SECURITY vercel.json - CSP, isolation, HSTS and related headers

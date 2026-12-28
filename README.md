@@ -2,6 +2,8 @@
 
 Free, browser-only maker of faceless story videos. Paste a headline and a story, pick a voice and a background, and download a captioned 1080x1920 MP4. No backend, no accounts, no watermark.
 
+**Live:** https://storyloop-one.vercel.app
+
 By [Kriosity](https://kriosity.in). Licensed under GPL-3.0-or-later.
 
 ## Run it
