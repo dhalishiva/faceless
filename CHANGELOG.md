@@ -1,5 +1,10 @@
 # Changelog
 
+## [v1.2] 2026-12-28
+- ADDED    public/backgrounds, src/config/backgrounds.json - ten more original loops, 14 in all (requested by user)
+- CHANGED  global.css - smaller background tiles so 14 fit in two rows on a desktop
+- ADDED    tests/backgrounds.test.ts - every clip and poster exists and stays light
+
 ## [v1.1] 2026-12-28
 - ADDED    public/voices, src/config/voices.ts - 11 more voices, now 6 male and 6 female, Adam still the default (requested by user)
 - ADDED    engine/thumbnail.ts, ThumbnailButton.tsx - download the opening card as a 1080x1920 JPEG (requested by user)

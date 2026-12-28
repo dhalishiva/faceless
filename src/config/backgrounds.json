@@ -2,5 +2,15 @@
   { "id": "block-run", "name": "Block run", "video": "/backgrounds/block-run.mp4", "poster": "/backgrounds/block-run.jpg", "thumbnailAt": 4.14, "credit": "StoryLoop original", "licence": "CC0-1.0" },
   { "id": "night-road", "name": "Night road", "video": "/backgrounds/night-road.mp4", "poster": "/backgrounds/night-road.jpg", "thumbnailAt": 0.8, "credit": "StoryLoop original", "licence": "CC0-1.0" },
   { "id": "neon-tunnel", "name": "Neon tunnel", "video": "/backgrounds/neon-tunnel.mp4", "poster": "/backgrounds/neon-tunnel.jpg", "thumbnailAt": 1.2, "credit": "StoryLoop original", "licence": "CC0-1.0" },
-  { "id": "colour-steps", "name": "Colour steps", "video": "/backgrounds/colour-steps.mp4", "poster": "/backgrounds/colour-steps.jpg", "thumbnailAt": 1.2, "credit": "StoryLoop original", "licence": "CC0-1.0" }
+  { "id": "colour-steps", "name": "Colour steps", "video": "/backgrounds/colour-steps.mp4", "poster": "/backgrounds/colour-steps.jpg", "thumbnailAt": 1.2, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "sunset-drive", "name": "Sunset drive", "video": "/backgrounds/sunset-drive.mp4", "poster": "/backgrounds/sunset-drive.jpg", "thumbnailAt": 0, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "city-flight", "name": "City flight", "video": "/backgrounds/city-flight.mp4", "poster": "/backgrounds/city-flight.jpg", "thumbnailAt": 3.3, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "rooftop-run", "name": "Rooftop run", "video": "/backgrounds/rooftop-run.mp4", "poster": "/backgrounds/rooftop-run.jpg", "thumbnailAt": 6.6, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "mine-cart", "name": "Mine cart", "video": "/backgrounds/mine-cart.mp4", "poster": "/backgrounds/mine-cart.jpg", "thumbnailAt": 0, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "snow-run", "name": "Snow run", "video": "/backgrounds/snow-run.mp4", "poster": "/backgrounds/snow-run.jpg", "thumbnailAt": 3.3, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "sky-islands", "name": "Sky islands", "video": "/backgrounds/sky-islands.mp4", "poster": "/backgrounds/sky-islands.jpg", "thumbnailAt": 0, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "coral-reef", "name": "Coral reef", "video": "/backgrounds/coral-reef.mp4", "poster": "/backgrounds/coral-reef.jpg", "thumbnailAt": 5, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "marble-run", "name": "Marble run", "video": "/backgrounds/marble-run.mp4", "poster": "/backgrounds/marble-run.jpg", "thumbnailAt": 0, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "dominoes", "name": "Dominoes", "video": "/backgrounds/dominoes.mp4", "poster": "/backgrounds/dominoes.jpg", "thumbnailAt": 1.6, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "colour-waves", "name": "Colour waves", "video": "/backgrounds/colour-waves.mp4", "poster": "/backgrounds/colour-waves.jpg", "thumbnailAt": 3.3, "credit": "StoryLoop original", "licence": "CC0-1.0" }
 ]

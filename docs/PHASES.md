@@ -10,7 +10,7 @@
 
 ## Next ideas
 - [x] More voices (`src/config/voices.ts`)
-- [ ] More backgrounds (`src/config/backgrounds.json`)
+- [x] More backgrounds (`src/config/backgrounds.json`)
 - [ ] Background music
 - [ ] Custom domain storyloop.kriosity.in
 
