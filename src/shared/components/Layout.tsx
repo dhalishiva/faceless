@@ -1,5 +1,6 @@
 import { Suspense, useSyncExternalStore } from 'react';
 import { Link, Outlet, ScrollRestoration } from 'react-router';
+import { ThemeToggle } from './ThemeToggle';
 
 function subscribe(notify: () => void) {
   window.addEventListener('online', notify);
@@ -23,7 +24,10 @@ export function Layout() {
           </svg>
           StoryLoop
         </Link>
-        <a href="https://kriosity.in" rel="noopener">by Kriosity</a>
+        <div className="header-end">
+          <a href="https://kriosity.in" rel="noopener">by Kriosity</a>
+          <ThemeToggle />
+        </div>
       </header>
       {!online && (
         <p className="offline-bar" role="status">

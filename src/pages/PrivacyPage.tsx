@@ -8,7 +8,7 @@ export default function PrivacyPage() {
       <p>StoryLoop has no accounts, no analytics and no advertising. Your stories, voices and videos are made in your browser and are never sent to us.</p>
       <h2>What stays on your device</h2>
       <ul>
-        <li>Your draft and settings, so they’re there when you come back.</li>
+        <li>Your draft, settings and light or dark choice, so they’re there when you come back.</li>
         <li>The voice model, so it downloads only once.</li>
       </ul>
       <p>To remove both, clear the site data for StoryLoop in your browser settings.</p>

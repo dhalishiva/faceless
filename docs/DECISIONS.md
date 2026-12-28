@@ -19,3 +19,4 @@
 | D-015 | 2026-12-28 | No offline page; a banner appears when the connection drops | The page keeps working offline once open, so a separate page would hide the draft | Offline page | approved |
 | D-016 | 2026-12-28 | Offer 12 voices: the better-graded Kokoro English ones, plus Adam (default) and Onyx for a very deep read | User asked for at least 5 male and 5 female | Shipping all 28 English voices, many graded D by the model's authors | approved |
 | D-017 | 2026-12-28 | Thumbnail uses a chosen moment per background, not frame one | Matches the user's reference image; the first frame of Block run is off-centre | First frame | approved |
+| D-018 | 2026-12-28 | Dark mode follows the device until the visitor uses the switch; videos and thumbnails look the same in both | Visitors expect their device setting; exports must not depend on site theme | Dark only, or a three-way menu | approved |

@@ -18,5 +18,6 @@ export default tseslint.config(
       'no-console': ['error', { allow: ['error'] }],
     },
   },
+  { files: ['public/**/*.js'], languageOptions: { globals: globals.browser, sourceType: 'script' } },
   { files: ['src/**/*.tsx'], ...jsxA11y.flatConfigs.recommended },
 );

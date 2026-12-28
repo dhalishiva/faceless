@@ -1,5 +1,10 @@
 # Changelog
 
+## [v1.3] 2026-12-28
+- ADDED    Dark mode: follows the device, with a switch in the header (requested by user)
+- ADDED    public/theme.js - sets the theme before the first paint, as a file because the CSP blocks inline scripts
+- CHANGED  global.css - colours named by role, so both themes share one stylesheet
+
 ## [v1.2] 2026-12-28
 - ADDED    public/backgrounds, src/config/backgrounds.json - ten more original loops, 14 in all (requested by user)
 - CHANGED  global.css - smaller background tiles so 14 fit in two rows on a desktop
