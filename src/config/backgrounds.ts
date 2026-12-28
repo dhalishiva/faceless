@@ -7,6 +7,8 @@ const backgroundSchema = z.object({
   name: z.string().min(1),
   video: z.string().startsWith('/backgrounds/'),
   poster: z.string().startsWith('/backgrounds/'),
+  /** The moment, in seconds, that looks best behind the headline. */
+  thumbnailAt: z.number().min(0).default(0),
   credit: z.string().min(1),
   licence: z.string().min(1),
 });

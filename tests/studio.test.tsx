@@ -71,6 +71,22 @@ describe('studio', () => {
     expect(choice).toBeChecked();
   });
 
+  it('lets the visitor pick another voice, with Adam chosen first', async () => {
+    render(<Studio />);
+    const narrator = screen.getByLabelText('Narrator');
+    expect(narrator).toHaveDisplayValue(/^Adam/);
+    await userEvent.selectOptions(narrator, screen.getByRole('option', { name: /^Bella/ }));
+    expect(narrator).toHaveDisplayValue(/^Bella/);
+  });
+
+  it('offers a thumbnail once there is a headline', async () => {
+    render(<Studio />);
+    const button = screen.getByRole('button', { name: 'Download thumbnail' });
+    expect(button).toBeDisabled();
+    await userEvent.type(screen.getByLabelText('Headline'), 'I live alone.');
+    expect(button).toBeEnabled();
+  });
+
   it('ignores a damaged saved draft', () => {
     localStorage.setItem('storyloop.project.v1', '{"headline":5}');
     render(<Studio />);

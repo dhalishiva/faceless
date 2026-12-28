@@ -1,5 +1,5 @@
 /** A safe file name from the headline: "My flat? Haunted!" becomes "my-flat-haunted". */
-export function videoFileName(headline: string, part: { index: number; count: number }): string {
+function slugFrom(headline: string): string {
   const slug = headline
     .normalize('NFKD')
     .replace(/[\u0300-\u036f]/g, '')
@@ -8,6 +8,14 @@ export function videoFileName(headline: string, part: { index: number; count: nu
     .replace(/^-+|-+$/g, '')
     .slice(0, 60)
     .replace(/-+$/, '');
+  return slug || 'storyloop-video';
+}
+
+export function videoFileName(headline: string, part: { index: number; count: number }): string {
   const suffix = part.count > 1 ? `-part-${part.index + 1}` : '';
-  return `${slug || 'storyloop-video'}${suffix}.mp4`;
+  return `${slugFrom(headline)}${suffix}.mp4`;
+}
+
+export function thumbnailFileName(headline: string): string {
+  return `${slugFrom(headline)}-thumbnail.jpg`;
 }

@@ -15,6 +15,7 @@ import { CaptionPanel } from './CaptionPanel';
 import { OutputPanel } from './OutputPanel';
 import { PreviewPlayer } from './PreviewPlayer';
 import { StoryPanel } from './StoryPanel';
+import { ThumbnailButton } from './ThumbnailButton';
 import { VoicePanel } from './VoicePanel';
 
 function toRequest({ headline, story, voice }: Project): NarrationRequest {
@@ -44,7 +45,8 @@ export function Studio() {
 
   const { headline, story, community, author, captions, voice } = project;
   const script = useMemo(() => buildScript(headline, story), [headline, story]);
-  const estimate = useMemo(() => estimateTimeline(script, voice.speed, voice.pause), [script, voice.speed, voice.pause]);
+  const pace = voice.speed * getVoice(voice.id).pace;
+  const estimate = useMemo(() => estimateTimeline(script, pace, voice.pause), [script, pace, voice.pause]);
   const background = getBackground(project.backgroundId);
 
   const key = requestKey(toRequest(project));
@@ -57,9 +59,9 @@ export function Studio() {
     const shownHeadline = showExample ? EXAMPLE_STORY.headline : cleanPastedText(headline).replace(/\s+/g, ' ').trim();
     const timeline =
       readyVoice?.narration.timeline ??
-      (showExample ? estimateTimeline(buildScript(EXAMPLE_STORY.headline, EXAMPLE_STORY.story), voice.speed, voice.pause) : estimate);
+      (showExample ? estimateTimeline(buildScript(EXAMPLE_STORY.headline, EXAMPLE_STORY.story), pace, voice.pause) : estimate);
     return createScene({ headline: shownHeadline, community: community.trim(), author: author.trim(), captions, timeline });
-  }, [showExample, headline, community, author, captions, readyVoice, estimate, voice.speed, voice.pause]);
+  }, [showExample, headline, community, author, captions, readyVoice, estimate, pace, voice.pause]);
 
   const ranges = useMemo(() => splitForShorts(scene.timeline), [scene.timeline]);
   const exportKey = JSON.stringify([key, community, author, captions, project.backgroundId, voice.volume, split, resolution]);
@@ -145,6 +147,7 @@ export function Studio() {
             video.cancel();
           }}
         />
+        <ThumbnailButton scene={scene} background={background} hasHeadline={!showExample && scene.headline !== ''} />
       </aside>
     </div>
   );

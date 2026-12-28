@@ -17,3 +17,5 @@
 | D-013 | 2026-12-28 | Export runs on the main thread, not in a worker | Encoding is already off-thread in WebCodecs, and page fonts are available without reloading them | Export worker | approved |
 | D-014 | 2026-12-28 | AAC encoder is loaded only when the browser lacks one | Keeps the page light for everyone else | Always bundling it | approved |
 | D-015 | 2026-12-28 | No offline page; a banner appears when the connection drops | The page keeps working offline once open, so a separate page would hide the draft | Offline page | approved |
+| D-016 | 2026-12-28 | Offer 12 voices: the better-graded Kokoro English ones, plus Adam (default) and Onyx for a very deep read | User asked for at least 5 male and 5 female | Shipping all 28 English voices, many graded D by the model's authors | approved |
+| D-017 | 2026-12-28 | Thumbnail uses a chosen moment per background, not frame one | Matches the user's reference image; the first frame of Block run is off-centre | First frame | approved |

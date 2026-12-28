@@ -1,6 +1,6 @@
 [
-  { "id": "block-run", "name": "Block run", "video": "/backgrounds/block-run.mp4", "poster": "/backgrounds/block-run.jpg", "credit": "StoryLoop original", "licence": "CC0-1.0" },
-  { "id": "night-road", "name": "Night road", "video": "/backgrounds/night-road.mp4", "poster": "/backgrounds/night-road.jpg", "credit": "StoryLoop original", "licence": "CC0-1.0" },
-  { "id": "neon-tunnel", "name": "Neon tunnel", "video": "/backgrounds/neon-tunnel.mp4", "poster": "/backgrounds/neon-tunnel.jpg", "credit": "StoryLoop original", "licence": "CC0-1.0" },
-  { "id": "colour-steps", "name": "Colour steps", "video": "/backgrounds/colour-steps.mp4", "poster": "/backgrounds/colour-steps.jpg", "credit": "StoryLoop original", "licence": "CC0-1.0" }
+  { "id": "block-run", "name": "Block run", "video": "/backgrounds/block-run.mp4", "poster": "/backgrounds/block-run.jpg", "thumbnailAt": 4.14, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "night-road", "name": "Night road", "video": "/backgrounds/night-road.mp4", "poster": "/backgrounds/night-road.jpg", "thumbnailAt": 0.8, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "neon-tunnel", "name": "Neon tunnel", "video": "/backgrounds/neon-tunnel.mp4", "poster": "/backgrounds/neon-tunnel.jpg", "thumbnailAt": 1.2, "credit": "StoryLoop original", "licence": "CC0-1.0" },
+  { "id": "colour-steps", "name": "Colour steps", "video": "/backgrounds/colour-steps.mp4", "poster": "/backgrounds/colour-steps.jpg", "thumbnailAt": 1.2, "credit": "StoryLoop original", "licence": "CC0-1.0" }
 ]

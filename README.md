@@ -26,11 +26,11 @@ Use `npm run build && npm run preview` when judging voice speed: the dev server 
 **Add a background**
 1. Put a vertical MP4 (H.264, 30 fps, 9:16, ideally under 6 MB, first and last frame matching) in `public/backgrounds/`.
 2. Add a 360x640 JPG of it: `ffmpeg -ss 2 -i clip.mp4 -frames:v 1 -vf scale=360:640 clip.jpg`
-3. Add one entry to `src/config/backgrounds.json`. `credit` and `licence` are required. Only add clips you have the right to share with every visitor.
+3. Add one entry to `src/config/backgrounds.json`. `credit` and `licence` are required; `thumbnailAt` is the second used for the thumbnail (0 if left out). Only add clips you have the right to share with every visitor.
 
 **Add a voice**
 1. Copy the voice's `.bin` file into `public/voices/`. They come in the `kokoro-js` npm package and on the [Kokoro model page](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/main/voices).
-2. Add one entry to `src/config/voices.ts`. American and British English work today.
+2. Add one entry to `src/config/voices.ts`, with its gender (which sets its group in the list) and pace compared with Adam. American and British English work today.
 
 **Add a caption font or colour**: `src/config/captions.ts`, plus the font import in `src/main.tsx`.
 
@@ -44,6 +44,7 @@ Use `npm run build && npm run preview` when judging voice speed: the dev server 
 | Pitch, loudness, WAV | `engine/audio.ts` |
 | Draw a frame (preview and export share it) | `engine/scene.ts`, `engine/captions.ts` |
 | Encode the MP4 | `engine/export-video.ts` |
+| Make the thumbnail | `engine/thumbnail.ts` |
 
 All paths are under `src/features/studio/`. More in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 

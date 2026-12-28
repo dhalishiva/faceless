@@ -28,7 +28,8 @@ One renderer draws both the preview and the export, so they always match.
     |   |   |-- BackgroundPanel (loop library)
     |   |   |-- CaptionPanel (font, colour, size, position, words shown)
     |   |   |-- PreviewPlayer (canvas, play, seek)
-    |   |   `-- OutputPanel (progress, cancel, split for Shorts, download)
+    |   |   |-- OutputPanel (progress, cancel, split for Shorts, download)
+    |   |   `-- ThumbnailButton (opening card as JPEG)
     |   |-- Pages (Privacy, Licences)
     |   `-- Fallback (NotFoundPage, ErrorBoundary, RouteError)
     |-- Engine
@@ -56,6 +57,7 @@ graph TD
   captions --> scene
   backgrounds[(backgrounds.json)] --> BackgroundPanel & PreviewPlayer
   PreviewPlayer --> scene
+  Studio --> ThumbnailButton --> thumbnail --> scene
   useVideoExport --> exportVideo[export-video] --> scene
 ```
 

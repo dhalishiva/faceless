@@ -1,4 +1,4 @@
-import { VOICES } from '@/config/voices';
+import { VOICE_GROUPS } from '@/config/voices';
 import { Slider } from '@/shared/components/Slider';
 import { LIMITS, type VoiceSettings } from '../project';
 
@@ -19,8 +19,12 @@ export function VoicePanel({ voice, busy, sampleUrl, onChange, onSample }: Voice
         <div className="field">
           <label htmlFor="voice">Narrator</label>
           <select id="voice" value={voice.id} onChange={(event) => set({ id: event.currentTarget.value })}>
-            {VOICES.map(({ id, name, description }) => (
-              <option key={id} value={id}>{`${name}, ${description}`}</option>
+            {VOICE_GROUPS.map(({ label, voices }) => (
+              <optgroup key={label} label={label}>
+                {voices.map(({ id, name, description }) => (
+                  <option key={id} value={id}>{`${name}: ${description}`}</option>
+                ))}
+              </optgroup>
             ))}
           </select>
         </div>

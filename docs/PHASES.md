@@ -9,7 +9,7 @@
 | 5 Hosting | Push, Vercel deploy, CI, docs/DEPLOYMENT.md, live check | done |
 
 ## Next ideas
-- [ ] More voices (`src/config/voices.ts`)
+- [x] More voices (`src/config/voices.ts`)
 - [ ] More backgrounds (`src/config/backgrounds.json`)
 - [ ] Background music
 - [ ] Custom domain storyloop.kriosity.in

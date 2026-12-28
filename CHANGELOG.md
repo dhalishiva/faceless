@@ -1,5 +1,10 @@
 # Changelog
 
+## [v1.1] 2026-12-28
+- ADDED    public/voices, src/config/voices.ts - 11 more voices, now 6 male and 6 female, Adam still the default (requested by user)
+- ADDED    engine/thumbnail.ts, ThumbnailButton.tsx - download the opening card as a 1080x1920 JPEG (requested by user)
+- CHANGED  Studio.tsx - length estimate follows each voice's own pace
+
 ## [phase-5] 2026-12-28
 - ADDED    .github/workflows/ci.yml - lint, test, type-check, build and audit on every push
 - ADDED    docs/DEPLOYMENT.md - hosting guide for the Vercel project (D-003)

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { alignWords } from '@/features/studio/engine/align';
 import { findGroup, groupCaptions } from '@/features/studio/engine/captions';
-import { videoFileName } from '@/features/studio/engine/file-name';
+import { thumbnailFileName, videoFileName } from '@/features/studio/engine/file-name';
 import { buildScript } from '@/features/studio/engine/text';
 import { estimateTimeline, splitForShorts } from '@/features/studio/engine/timing';
 
@@ -64,4 +64,5 @@ describe('splitting for Shorts', () => {
 it('makes safe file names', () => {
   expect(videoFileName('My café? <Haunted>!', { index: 0, count: 1 })).toBe('my-cafe-haunted.mp4');
   expect(videoFileName('हिंदी', { index: 1, count: 3 })).toBe('storyloop-video-part-2.mp4');
+  expect(thumbnailFileName('I live alone.')).toBe('i-live-alone-thumbnail.jpg');
 });
