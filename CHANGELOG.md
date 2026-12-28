@@ -1,0 +1,21 @@
+# Changelog
+
+## [phase-5] 2026-12-28
+- ADDED    .github/workflows/ci.yml - lint, test, type-check, build and audit on every push
+- ADDED    docs/DEPLOYMENT.md - hosting guide for the Vercel project (D-003)
+
+## [phase-4] 2026-12-28
+- SECURITY vercel.json - CSP, isolation, HSTS and related headers
+- SECURITY src/config/model.ts - pinned revision and checksum for the voice model (D-008)
+- ADDED    docs/SECURITY.md - review table
+
+## [phase-2] 2026-12-28
+- ADDED    src/features/studio/engine - text, voice, timing, pitch, captions, drawing and export (D-007, D-009, D-010)
+- ADDED    src/features/studio/components - story, voice, background, caption, preview and output panels
+- ADDED    public/backgrounds - four original loops (D-004, D-005)
+- ADDED    src/pages - home, privacy, licences, 404
+- ADDED    tests - 42 unit and component tests
+- ADDED    LICENSE - GPL-3.0 (D-012, requested by user)
+
+## [phase-1] 2026-12-28
+- ADDED    docs/DECISIONS.md, docs/ARCHITECTURE.md, docs/PHASES.md - blueprint (requested by user)
